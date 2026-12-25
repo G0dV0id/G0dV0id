@@ -1,37 +1,36 @@
-# Hi, I'm Shashwat Basnet 👋
+# Shashwat Basnet
 
-I'm a B.Tech CSE student at **USICT, GGSIPU** (graduating 2027). I build software to understand systems — from real-time applications to developer tools and data-driven projects.
+**B.Tech Computer Science, USICT · GGSIPU · 2027**  
+Backend and product engineering · Systems · Databases · Developer tools · AI infrastructure
 
----
+I build software to understand how real applications work end to end: how data is modelled, services communicate, state stays consistent, and systems fail.
 
-## 🛠️ Projects
+I'm currently looking for software engineering internships, with a focus on backend and product engineering.
 
-### [Nexus](https://github.com/G0dV0id/Nexus)
-Real-time gaming venue management. Core workflow works: live seat state, WebSocket-synchronised sessions, per-minute billing, and PDF receipts. An Electron agent for remote control is still in progress.
+## Selected projects
 
-### [tinyGit](https://github.com/G0dV0id/tinyGit)
-A small Git implementation exploring content-addressed objects, the staging index, refs, and commits.
+### [Atlas](https://github.com/G0dV0id/atlas) · Ongoing
+A codebase exploration and Q&A system. The core workflow is implemented: Tree-sitter symbol extraction, PostgreSQL persistence, embeddings in Qdrant, BM25 + vector retrieval with Reciprocal Rank Fusion, and citation-validated answers. Current work is focused on ingestion reliability, task lifecycle, and test hardening.
 
-### [atlas](https://github.com/G0dV0id/atlas)
-A codebase Q&A assistant exploring symbol-aware chunking, hybrid retrieval, and source-grounded citations. *(In progress)*
+### [Nexus](https://github.com/G0dV0id/Nexus) · Core workflow implemented
+A real-time gaming venue management system with live seat state, WebSocket-synchronised sessions, per-minute billing, customer records, and PDF receipts. The Electron desktop-agent integration remains experimental.
 
-### [Visual-OLS-and-Ridge-support](https://github.com/G0dV0id/Visual-OLS-and-Ridge-support)
-Interactive Streamlit visualisation of ordinary least squares and ridge regression, with geometric intuition and loss surfaces.
+### [tinyGit](https://github.com/G0dV0id/tinyGit) · Completed learning project
+A small Git-inspired version-control implementation exploring object storage, trees, commits, staging, references, history, and checkout. It intentionally implements a limited command set rather than Git compatibility.
 
-### [recommendation-for-jiu-jitsu-moves](https://github.com/G0dV0id/recommendation-for-jiu-jitsu-moves)
-A Streamlit recommendation-system project combining user collaborative filtering and content-based ranking for Brazilian Jiu-Jitsu techniques.
+### [BJJ Recommendation Explorer](https://github.com/G0dV0id/recommendation-for-jiu-jitsu-moves) · Exploratory prototype
+A Streamlit application comparing user-based and item-based collaborative filtering, content-based ranking, and a hybrid recommender over a small hand-curated Brazilian Jiu-Jitsu dataset.
 
-### [Movement-Intelligence](https://github.com/G0dV0id/Movement-Intelligence)
-Early-stage exploration of movement analysis and training feedback.
+### [Ridge Regression Geometric Lab](https://github.com/G0dV0id/Visual-OLS-and-Ridge-support) · Learning tool
+An interactive Streamlit lab for exploring OLS and ridge regression through bias–variance behaviour, eigenvalues, coefficient paths, SVD shrinkage, and loss-surface geometry.
 
----
+## Engineering interests
 
-## 🌱 Interests
+- Backend APIs, relational data modelling, and database reliability
+- Real-time applications and distributed service fundamentals
+- Retrieval systems, code intelligence, and AI infrastructure
+- Developer tools and understanding software internals
 
-Backend systems · Databases · Distributed services · Developer tools · AI infrastructure
+## Connect
 
----
-
-## 📫 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shashwat%20Basnet-blue?logo=linkedin)](https://www.linkedin.com/in/shashwat-basnet-7907b5317)
+[LinkedIn](https://www.linkedin.com/in/shashwat-basnet-7907b5317) · [GitHub](https://github.com/G0dV0id)
